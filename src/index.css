@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* small fallback styles */
+body { @apply bg-white; }
